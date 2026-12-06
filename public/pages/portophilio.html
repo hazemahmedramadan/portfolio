@@ -3,84 +3,108 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#5a0000" />
+    <link rel="shortcut icon" href="../assets/imgs/Hazem.png" type="image/x-icon" />
     <link rel="stylesheet" href="../style.css" />
-    <title>Hazem ahmed | بورتوفيليو</title>
+    <title>بورتفوليو | Hazem Ahmed</title>
   </head>
   <body>
+    <div id="preloader" role="status" aria-label="جاري تحميل الصفحة">
+      <div class="loader-3d" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <div class="loader-ring inner"></div>
+        <div class="loader-core"></div>
+      </div>
+      <div class="loader-brand">Hazem Ahmed</div>
+    </div>
+
+    <canvas id="bg-3d" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header>
       <h1><a href="../index.html#land">Hazem Ahmed</a></h1>
       <ul>
-        <a href="../index.html#projects"><li>مشاريع</li></a>
-        <a href="../index.html#skills"><li>مهارات</li></a>
-        <a href="../index.html#contact"><li>تواصل معي</li></a>
+        <li><a href="../index.html#services">خدماتي</a></li>
+        <li><a href="../index.html#projects">مشاريع</a></li>
+        <li><a href="../index.html#skills">مهارات</a></li>
+        <li><a href="../index.html#contact">تواصل معي</a></li>
       </ul>
-      <img src="../assets/imgs/list.png" alt="menu" />
+      <img class="menu-toggle" src="../assets/imgs/list.png" alt="فتح القائمة" />
     </header>
-    <div class="project-content">
-      <a href="../index.html"><img class="close" src="../assets/imgs/close.png" alt="close" /></a>
+
+    <main class="project-content">
+      <a href="../index.html#projects" class="close-link" aria-label="إغلاق والعودة للمشاريع">
+        <img class="close" src="../assets/imgs/close.png" alt="إغلاق" />
+      </a>
+
       <div class="images-container">
         <div class="img">
-          <img
-            src="../assets/imgs/projects/portophilio/land.png"
-            alt="project" />
+          <img src="../assets/imgs/projects/portophilio/land.png" alt="واجهة الصفحة الرئيسية" />
         </div>
         <div class="img">
-          <img
-            src="../assets/imgs/projects/portophilio/projects.png"
-            alt="project" />
+          <img src="../assets/imgs/projects/portophilio/projects.png" alt="قسم المشاريع" />
         </div>
         <div class="img">
-          <img
-            src="../assets/imgs/projects/portophilio/project.png"
-            alt="project" />
+          <img src="../assets/imgs/projects/portophilio/project.png" alt="تفاصيل المشروع" />
         </div>
         <div class="img">
-          <img
-            src="../assets/imgs/projects/portophilio/skills.png"
-            alt="project" />
+          <img src="../assets/imgs/projects/portophilio/skills.png" alt="قسم المهارات" />
         </div>
         <div class="img">
-          <img
-            src="../assets/imgs/projects/portophilio/contact.png"
-            alt="project" />
+          <img src="../assets/imgs/projects/portophilio/contact.png" alt="قسم التواصل" />
         </div>
       </div>
+
       <div class="all-details">
-        <h2>صفحة البورتفيليو</h2>
+        <h2>صفحة البورتفوليو</h2>
         <p>
-          صفحة بتصميم انيق بتداخل الالوان الاحمر الداكن و الاسود في الخلفية مع
-          شريط تنقل fixed متنقل معاك طول م انت في الصفحة متجاوب مع جميع الاجهزة
-          مع الحفاظ على نفس التنسيق و التصميم ترى مباشرا عند دخول الصفحة صورة لي
-          وبعض الكلام الذي اتمنى ان ينال يرضاكم مع زر لعرض تفاصيل عني تم انشاء
-          صفحة التفاصيل منفصلة يوجد بها العديد من المعلومات والتفاصيل السرية عني
-          ثم يأتي جزء المشاريع بعرض بسيط للمشاريع عند الضغط على المشروع يظهر لك
-          التفاصيل الكاملة للمشروع وتنسيق مثل الصفحة اللتي تقف فيها الان
-          <br />
-          يأتي بعده قسم المهارات بمساعدة من gemini تمكنت من الحصول على التصميم
-          الدائري مع الايكونات الطائفة حوله "سر : جرب تدوس او تقف على احد هذه
-          الايكونات" <br />
-          ثم آخرا اول خطوة لك لبدأ مشروعك معي وكيفية التواصل معي ... متنساش
-          تسبلي رسالة حلوة :)
+          صفحة بتصميم أنيق بتداخل الألوان الأحمر الداكن والأسود مع خلفية ثلاثية
+          الأبعاد تفاعلية، وشريط تنقل ثابت متجاوب مع جميع الأجهزة. عند دخول
+          الصفحة ترى واجهة تعريفية بتأثير 3D مع زر لعرض صفحة التفاصيل الشخصية،
+          يليها قسم الخدمات والمشاريع مع إمكانية التصفية، ثم قسم المهارات الدائري
+          المداري، وأخيراً قسم التواصل المباشر عبر واتساب.
         </p>
         <hr />
         <div>
-          <h4>اللغات المستخدمة</h4>
+          <h4>اللغات والتقنيات المستخدمة</h4>
           <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Java Script</li>
+            <li>HTML5</li>
+            <li>CSS3 (3D Perspective &amp; Glassmorphism)</li>
+            <li>JavaScript (3D Canvas Engine &amp; Interactive Tilt)</li>
           </ul>
         </div>
         <hr />
         <div>
-          <h4>الادوات المستخدمة</h4>
+          <h4>الأدوات المستخدمة</h4>
           <ul>
-            <li>Canva : للتصميم الاولي للموقع</li>
-            <li>Gemini : المساعدة في انشاء قسم المهارات</li>
+            <li>Canva : للتصميم الأولي للموقع</li>
+            <li>Gemini : للمساعدة في تطوير الأفكار والتصميم</li>
           </ul>
         </div>
+        <hr />
+        <div>
+          <h4>روابط المشروع</h4>
+          <div class="project-detail-links">
+            <a
+              href="https://hazem-a.web.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-primary"
+              >🌐 زيارة الموقع المباشر</a
+            >
+            <a
+              href="https://github.com/hazemahmedramadan/portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-secondary"
+              >💻 مستودع الكود على GitHub</a
+            >
+          </div>
+        </div>
       </div>
-    </div>
+    </main>
+
     <script src="../js/main.js"></script>
   </body>
 </html>

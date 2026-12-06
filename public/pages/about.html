@@ -3,31 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- ربط ملف التنسيق الأساسي اللي برة المجلد -->
+    <meta name="theme-color" content="#5a0000" />
+    <link rel="shortcut icon" href="../assets/imgs/Hazem.png" type="image/x-icon" />
     <link rel="stylesheet" href="../style.css" />
     <title>تفاصيل عني | Hazem Ahmed</title>
   </head>
   <body>
+    <div id="preloader" role="status" aria-label="جاري تحميل الصفحة">
+      <div class="loader-3d" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <div class="loader-ring inner"></div>
+        <div class="loader-core"></div>
+      </div>
+      <div class="loader-brand">Hazem Ahmed</div>
+    </div>
+
+    <canvas id="bg-3d" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header>
       <h1><a href="../index.html#land">Hazem Ahmed</a></h1>
       <ul>
-        <a href="../index.html#projects"><li>مشاريع</li></a>
-        <a href="../index.html#skills"><li>مهارات</li></a>
-        <a href="../index.html#contact"><li>تواصل معي</li></a>
+        <li><a href="../index.html#services">خدماتي</a></li>
+        <li><a href="../index.html#projects">مشاريع</a></li>
+        <li><a href="../index.html#skills">مهارات</a></li>
+        <li><a href="../index.html#contact">تواصل معي</a></li>
       </ul>
-      <img src="../assets/imgs/list.png" alt="menu" />
+      <img class="menu-toggle" src="../assets/imgs/list.png" alt="فتح القائمة" />
     </header>
 
     <section id="about-page">
-      <div class="about-container">
-        <!-- قسم الصورة -->
+      <div class="about-container reveal">
         <div class="about-image">
-          <div class="img-wrapper">
-            <img src="../assets/imgs/Hazem.png" alt="Hazem Ahmed" />
+          <div class="img-wrapper tilt-3d" data-tilt-max="10">
+            <img src="../assets/imgs/Hazem.png" alt="حازم أحمد" />
           </div>
         </div>
 
-        <!-- قسم التفاصيل -->
         <div class="about-content">
           <h2 class="title">من هو حازم؟</h2>
           <p class="intro">
@@ -37,17 +50,16 @@
           </p>
 
           <div class="details-cards">
-            <!-- كارت الخبرة التقنية -->
-            <div class="detail-card">
+            <div class="detail-card tilt-3d" data-tilt-max="5">
               <h3>💻 رحلتي في التطوير</h3>
               <p>
-                أستمتع بكتابة كود نظيف ومتجاوب (Clean & Responsive). أمتلك خبرة
-                في تحويل تصميمات <strong>Figma</strong> المعقدة إلى صفحات ويب
+                أستمتع بكتابة كود نظيف ومتجاوب (Clean &amp; Responsive). أمتلك
+                خبرة في تحويل تصميمات <strong>Figma</strong> المعقدة إلى صفحات
+                ويب تفاعلية وسريعة.
               </p>
             </div>
 
-            <!-- كارت بيئة العمل -->
-            <div class="detail-card">
+            <div class="detail-card tilt-3d" data-tilt-max="5">
               <h3>⚙️ بيئة العمل (My Setup)</h3>
               <p>
                 كمحب للتقنية، أفضّل التحكم الكامل في جهاز الكمبيوتر الخاص بي.
@@ -57,8 +69,7 @@
               </p>
             </div>
 
-            <!-- كارت الهوايات -->
-            <div class="detail-card">
+            <div class="detail-card tilt-3d" data-tilt-max="5">
               <h3>🎮 اهتمامات أخرى</h3>
               <p>
                 بعيداً عن الأكواد البرمجية وتعديل الصور والفيديوهات، أستمتع جداً
@@ -76,12 +87,15 @@
         </div>
       </div>
     </section>
-    <script>
-      document
-        .querySelector("header img")
-        .addEventListener("click", function () {
-          document.querySelector("header ul").classList.toggle("show");
-        });
-    </script>
+
+    <button
+      type="button"
+      class="back-to-top"
+      aria-label="العودة للأعلى"
+      title="العودة للأعلى">
+      ↑
+    </button>
+
+    <script src="../js/main.js"></script>
   </body>
 </html>
