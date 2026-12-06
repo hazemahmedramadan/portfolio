@@ -3,118 +3,291 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./assets/imgs/Hazem.png" type="image/x-icon">
+    <meta
+      name="description"
+      content="الموقع الشخصي لحازم أحمد رمضان - مطور واجهات أمامية ومصمم مواقع ويب تفاعلية ثلاثية الأبعاد." />
+    <meta name="theme-color" content="#5a0000" />
+    <meta property="og:title" content="Hazem Ahmed | مطور ومصمم مواقع ويب" />
+    <meta
+      property="og:description"
+      content="استعرض مشاريعي ومهاراتي في تطوير الويب وتواصل معي مباشرة عبر واتساب." />
+    <meta property="og:image" content="./assets/imgs/Hazem.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="shortcut icon" href="./assets/imgs/Hazem.png" type="image/x-icon" />
     <link rel="stylesheet" href="./style.css" />
-    <title>Hazem Ahmed</title>
+    <title>Hazem Ahmed | حازم أحمد</title>
   </head>
   <body>
+    <div id="preloader" role="status" aria-label="جاري تحميل الموقع">
+      <div class="loader-3d" aria-hidden="true">
+        <div class="loader-ring"></div>
+        <div class="loader-ring inner"></div>
+        <div class="loader-core"></div>
+      </div>
+      <div class="loader-brand">Hazem Ahmed</div>
+      <div class="loader-text">جاري تجهيز التجربة...</div>
+    </div>
+
+    <canvas id="bg-3d" aria-hidden="true"></canvas>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
     <header>
       <h1><a href="#land">Hazem Ahmed</a></h1>
       <ul>
-        <a href="#projects"><li>مشاريع</li></a>
-        <a href="#skills"><li>مهارات</li></a>
-        <a href="#contact"><li>تواصل معي</li></a>
+        <li><a href="#services">خدماتي</a></li>
+        <li><a href="#projects">مشاريع</a></li>
+        <li><a href="#skills">مهارات</a></li>
+        <li><a href="#contact">تواصل معي</a></li>
       </ul>
-      <img src="./assets/imgs/list.png" alt="menu" />
+      <img
+        class="menu-toggle"
+        src="./assets/imgs/list.png"
+        alt="فتح القائمة" />
     </header>
+
     <section id="land">
-      <div class="img">
-        <img src="./assets/imgs/Hazem.png" alt="Hazem Ahmed" />
+      <div class="hero-visual">
+        <div class="img-stage tilt-3d" data-tilt-max="12">
+          <div class="orbit-ring" aria-hidden="true"></div>
+          <span class="floating-badge badge-1">⚡ Front-End Dev</span>
+          <span class="floating-badge badge-2">🎬 Video &amp; Design</span>
+          <img src="./assets/imgs/Hazem.png" alt="صورة حازم أحمد رمضان" />
+        </div>
       </div>
+
       <div class="caption">
+        <div class="hero-chip">
+          <span class="dot" aria-hidden="true"></span>
+          <span>متاح للعمل على مشاريع جديدة</span>
+        </div>
+
         <p>
-          <span>
-          مرحبا بك !
-          <br />
-          انا <strong> حازم احمد رمضان </strong> مطور ومصمم مواقع ويب <br /></span>
-          مع القليل من الخبرة في تعديل الصور وانشاء وتعديل الفيديوهات <br />
-          اسعى دائما لاكون تحت رضاكم ومتوافقا مع تطلعاتكم
+          <span class="greeting">مرحباً بك!</span>
+          أنا <strong>حازم أحمد رمضان</strong>
         </p>
+
+        <div class="typing-line" aria-live="polite">
+          <span class="typing-text"></span>
+          <span class="typing-cursor" aria-hidden="true"></span>
+        </div>
+
+        <p>
+          مع خبرة في تعديل الصور وإنشاء وتعديل الفيديوهات. أسعى دائماً لتقديم
+          تجربة ويب عصرية وسريعة تنال رضاكم وتلبي تطلعاتكم.
+        </p>
+
         <div class="buttons">
-          <!-- <button>تحميل CV</button> -->
-          <a href="./pages/about.html"><button>تفاصيل عني</button></a>
+          <a href="./pages/about.html" class="btn-primary">تفاصيل عني</a>
+          <a href="#contact" class="btn-secondary">تواصل عبر واتساب</a>
         </div>
       </div>
     </section>
-    <section id="projects">
-      <h2 class="section-title">مشاريعي</h2>
-      <p class="section-paragraph">حاجات خدت من عمري ساعااات</p>
+
+    <section id="stats" class="reveal" aria-label="إحصائيات سريعة">
+      <div class="stat-card tilt-3d" data-tilt-max="8">
+        <div class="stat-number" data-target="6" data-suffix="+">0</div>
+        <div class="stat-label">مهارات وتقنيات أساسية</div>
+      </div>
+      <div class="stat-card tilt-3d" data-tilt-max="8">
+        <div class="stat-number" data-target="100" data-suffix="%">0</div>
+        <div class="stat-label">تصميم متجاوب مع كل الشاشات</div>
+      </div>
+      <div class="stat-card tilt-3d" data-tilt-max="8">
+        <div class="stat-number" data-target="24" data-suffix="/7">0</div>
+        <div class="stat-label">تواصل سريع ومباشر عبر واتساب</div>
+      </div>
+    </section>
+
+    <section id="services" class="reveal">
+      <div class="section-header">
+        <h2 class="section-title">ماذا أقدم؟</h2>
+        <p class="section-paragraph">خدمات متكاملة لبناء حضورك الرقمي باحترافية</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card tilt-3d" data-tilt-max="9">
+          <div class="service-icon tilt-pop-sm">💻</div>
+          <h3 class="tilt-pop-sm">تطوير واجهات الويب</h3>
+          <p>
+            بناء صفحات ومواقع ويب سريعة ونظيفة باستخدام HTML وCSS وJavaScript
+            بتجربة مستخدم سلسة.
+          </p>
+        </article>
+        <article class="service-card tilt-3d" data-tilt-max="9">
+          <div class="service-icon tilt-pop-sm">🧊</div>
+          <h3 class="tilt-pop-sm">تصميمات تفاعلية 3D</h3>
+          <p>
+            إضافة لمسات بصرية وحركات ثلاثية الأبعاد تمنح موقعك طابعاً حديثاً
+            يجذب الزوار.
+          </p>
+        </article>
+        <article class="service-card tilt-3d" data-tilt-max="9">
+          <div class="service-icon tilt-pop-sm">🎨</div>
+          <h3 class="tilt-pop-sm">تعديل الصور والفيديو</h3>
+          <p>
+            تصميم المحتوى البصري عبر Canva ومونتاج الفيديوهات وتعديل الصور
+            بجودة مميزة.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <div class="section-header">
+        <h2 class="section-title">مشاريعي</h2>
+        <p class="section-paragraph">حاجات خدت من عمري ساعات وشغف</p>
+      </div>
+
+      <div class="project-filters" role="group" aria-label="تصفية المشاريع">
+        <button type="button" class="filter-btn active" data-filter="all">
+          الكل
+        </button>
+        <button type="button" class="filter-btn" data-filter="web">
+          مواقع ويب
+        </button>
+        <button type="button" class="filter-btn" data-filter="app">
+          تطبيقات
+        </button>
+      </div>
+
       <div class="projects">
-        <div class="project">
-          <img
-            src="./assets/imgs/projects/portophilio/cover.png"
-            alt="project-1" />
-          <div class="details">
-            <h3>بورتفيليو</h3>
-            <p>الصفحة اللي انت واقف فيها تم انشائها وتصميمها في يومين فقط</p>
+        <article class="project tilt-3d" data-tilt-max="10" data-category="web">
+          <div class="project-thumb">
+            <img
+              src="./assets/imgs/projects/portophilio/cover.png"
+              alt="مشروع البورتفوليو الشخصي"
+              loading="lazy" />
           </div>
-          <a href="./pages/portophilio.html"
-            ><button class="show-btn">اقرا المزيد</button></a
-          >
-        </div>
-        <div class="project">
-          <img src="./assets/imgs/projects/tasks/tasks.png" alt="project-1" />
           <div class="details">
-            <h3>تطبيق مهام</h3>
-            <p>تطبيق بسيط جدا لعرض مهامك اليومية</p>
+            <h3 class="tilt-pop-sm">بورتفوليو</h3>
+            <p>الصفحة التي تتصفحها الآن، تم تصميمها وبناؤها بتأثيرات 3D عصرية.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS 3D</span>
+              <span>JavaScript</span>
+            </div>
           </div>
-          <a href="./pages/tasks_app.html"
-            ><button class="show-btn">اقرا المزيد</button></a
-          >
-        </div>
+          <div class="project-actions">
+            <a href="./pages/portophilio.html" class="show-btn">اقرأ المزيد</a>
+            <a
+              href="https://hazem-a.web.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="show-btn outline"
+              >زيارة الموقع</a
+            >
+          </div>
+        </article>
+
+        <article class="project tilt-3d" data-tilt-max="10" data-category="app">
+          <div class="project-thumb">
+            <img
+              src="./assets/imgs/projects/tasks/tasks.png"
+              alt="مشروع تطبيق المهام"
+              loading="lazy" />
+          </div>
+          <div class="details">
+            <h3 class="tilt-pop-sm">تطبيق مهام</h3>
+            <p>تطبيق ويب عملي وبسيط لإدارة وعرض مهامك اليومية بسهولة.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="./pages/tasks_app.html" class="show-btn">اقرأ المزيد</a>
+            <a
+              href="https://hazemahmedramadan.github.io/tasks-app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="show-btn outline"
+              >تجربة التطبيق</a
+            >
+          </div>
+        </article>
+
+        <article class="project tilt-3d" data-tilt-max="10" data-category="app">
+          <div class="project-thumb">
+            <div class="project-thumb-placeholder" aria-hidden="true">
+              🧮
+              <span>CALCULATOR</span>
+            </div>
+          </div>
+          <div class="details">
+            <h3 class="tilt-pop-sm">آلة حاسبة</h3>
+            <p>تطبيق آلة حاسبة ويب تفاعلي وسريع لإجراء العمليات الحسابية اليومية.</p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+          <div class="project-actions">
+            <a href="./pages/calculator.html" class="show-btn">اقرأ المزيد</a>
+            <a
+              href="https://hazemahmedramadan.github.io/calculator/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="show-btn outline"
+              >تجربة التطبيق</a
+            >
+          </div>
+        </article>
       </div>
     </section>
-    <section id="skills" class="skills-section">
+
+    <section id="skills" class="skills-section reveal">
+      <div class="section-header">
+        <h2 class="section-title">مهاراتي التقنية</h2>
+        <p class="section-paragraph">قف أو اضغط على أي أيقونة لاكتشافها</p>
+      </div>
+
       <div class="skills-container">
-        <!-- الدائرة المنتصفة -->
+        <div class="skills-orbit-ring" aria-hidden="true"></div>
+        <div class="skills-orbit-ring inner" aria-hidden="true"></div>
+
         <div class="center-circle">
           <h2>مهاراتي</h2>
           <p>لازم تتعلم الصبر<br />قبل ما تبدأ تتعلم</p>
         </div>
 
-        <!-- أيقونة HTML5 (يسار) -->
-        <div class="skill-card skill-html">
+        <div class="skill-card skill-html" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/html.png" alt="HTML5" />
-            <!-- استبدل بمسار أيقونتك -->
           </div>
-          <span class="label">HTML</span>
+          <span class="label">HTML5</span>
         </div>
 
-        <!-- أيقونة YouTube (أعلى اليسار) -->
-        <div class="skill-card skill-yt">
+        <div class="skill-card skill-yt" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/vedio-creating.png" alt="Video Editing" />
           </div>
-          <span class="label">Video<br>Editing</span>
+          <span class="label">Video Editing</span>
         </div>
 
-        <!-- أيقونة CSS3 (أعلى اليمين) -->
-        <div class="skill-card skill-css">
+        <div class="skill-card skill-css" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/css-3.png" alt="CSS3" />
           </div>
-          <span class="label">CSS</span>
+          <span class="label">CSS3</span>
         </div>
 
-        <!-- أيقونة Canva (يمين) -->
-        <div class="skill-card skill-canva">
+        <div class="skill-card skill-canva" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/canva.png" alt="Canva" />
           </div>
           <span class="label">Canva</span>
         </div>
 
-        <!-- أيقونة الكاميرا (أسفل اليمين) -->
-        <div class="skill-card skill-camera">
+        <div class="skill-card skill-camera" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/photo-editing.png" alt="Photo Editing" />
           </div>
-          <span class="label">Photo<br>Editing</span>
+          <span class="label">Photo Editing</span>
         </div>
 
-        <!-- أيقونة JS (أسفل اليسار) -->
-        <div class="skill-card skill-js">
+        <div class="skill-card skill-js" tabindex="0">
           <div class="icon-box">
             <img src="./assets/imgs/java-script.png" alt="JavaScript" />
           </div>
@@ -122,37 +295,55 @@
         </div>
       </div>
     </section>
-    <section id="contact">
+
+    <section id="contact" class="reveal">
       <div class="links-And-header">
-        <h2>جاهز نبدا مشروع مع بعض..؟</h2>
-        <p>دايما عند حسن ظنك</p>
+        <h2>جاهز نبدأ مشروع مع بعض..؟</h2>
+        <p>دايماً عند حسن ظنك — راسلني مباشرة على واتساب أو تابعني هنا</p>
         <div class="links">
-          <a href="https://www.facebook.com/share/19GkUdMnCZ/" target="_blank"
+          <a
+            href="https://www.facebook.com/share/19GkUdMnCZ/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="فيسبوك"
             ><img src="./assets/imgs/facebook.png" alt="facebook"
           /></a>
           <a
             href="https://www.instagram.com/haz.em108?igsh=dW9oZzNhOGZ0Nmtx"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="إنستغرام"
             ><img src="./assets/imgs/instagram.png" alt="instagram"
           /></a>
           <a
             href="https://www.tiktok.com/@77_.78?_r=1&_t=ZS-983s8c9RHRx"
             target="_blank"
+            rel="noopener noreferrer"
+            aria-label="تيك توك"
             ><img src="./assets/imgs/tik-tok.png" alt="tik tok"
           /></a>
-          <a href="https://wa.me/201158181534" target="_blank"
+          <a
+            href="https://wa.me/201158181534"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="واتساب"
             ><img src="./assets/imgs/whatsapp.png" alt="whatsapp"
           /></a>
-          <a href="https://github.com/hazemahmedramadan" target="_blank"
+          <a
+            href="https://github.com/hazemahmedramadan"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="جيت هاب"
             ><img src="./assets/imgs/github.png" alt="github"
           /></a>
         </div>
       </div>
-      <form class="send-massage" id="contact-form">
-        <input
-          type="hidden"
-          name="access_key"
-          value="f9c6112e-6663-4a4b-ae08-90cb16a2795d" />
+
+      <form class="send-massage tilt-3d" data-tilt-max="5" id="contact-form">
+        <div class="whatsapp-badge">
+          <span>💬</span>
+          <span>مراسلة مباشرة عبر واتساب (01158181534)</span>
+        </div>
 
         <label for="Uname">اسمك</label>
         <input
@@ -160,56 +351,35 @@
           name="name"
           id="Uname"
           placeholder="اكتب اسمك هنا..."
-          required />
-
-        <label for="mail">الايميل</label>
-        <input
-          type="email"
-          name="email"
-          id="mail"
-          placeholder="exampel@gmail.com"
+          autocomplete="name"
           required />
 
         <label for="message">رسالتك</label>
         <textarea
           name="message"
           id="message"
-          placeholder="اكتب رسالتك هنا....."
+          placeholder="اكتب رسالتك أو تفاصيل مشروعك هنا..."
           required></textarea>
 
-        <button type="submit" id="submit-btn">ارسال</button>
+        <button type="submit" id="submit-btn">إرسال عبر واتساب</button>
 
-        <!-- مكان ظهور رسالة الإرسال -->
-        <div
-          id="form-result"
-          style="
-            margin-top: 15px;
-            display: none;
-            font-weight: bold;
-            text-align: center;
-          "></div>
+        <div id="form-result" role="status" aria-live="polite"></div>
       </form>
     </section>
-    <script type="module" src="./js/main.js"></script>
-    <script type="module">
-      // Import the functions you need from the SDKs you need
-      import { initializeApp } from "https://www.gstatic.com/firebasejs/12.16.0/firebase-app.js";
-      // TODO: Add SDKs for Firebase products that you want to use
-      // https://firebase.google.com/docs/web/setup#available-libraries
 
-      // Your web app's Firebase configuration
-      const firebaseConfig = {
-        apiKey: "AIzaSyDacV2c1dE9eJGvWRQM-NWF3iwwdf9ffDs",
-        authDomain: "hazem-a.firebaseapp.com",
-        databaseURL: "https://hazem-a-default-rtdb.firebaseio.com",
-        projectId: "hazem-a",
-        storageBucket: "hazem-a.firebasestorage.app",
-        messagingSenderId: "89887062585",
-        appId: "1:89887062585:web:bcda7a5b5d65302da32be8",
-      };
+    <footer>
+      <p>صُنع بشغف بواسطة <strong>حازم أحمد رمضان</strong></p>
+      <p>© 2026 Hazem Ahmed. جميع الحقوق محفوظة.</p>
+    </footer>
 
-      // Initialize Firebase
-      const app = initializeApp(firebaseConfig);
-    </script>
+    <button
+      type="button"
+      class="back-to-top"
+      aria-label="العودة للأعلى"
+      title="العودة للأعلى">
+      ↑
+    </button>
+
+    <script src="./js/main.js"></script>
   </body>
 </html>

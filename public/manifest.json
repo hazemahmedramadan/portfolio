@@ -1,0 +1,18 @@
+{
+  "name": "Hazem Ahmed Portfolio",
+  "short_name": "Hazem Ahmed",
+  "description": "الموقع الشخصي لحازم أحمد رمضان - مطور ومصمم مواقع ويب تفاعلية",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#070101",
+  "theme_color": "#5a0000",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "./assets/imgs/Hazem.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
